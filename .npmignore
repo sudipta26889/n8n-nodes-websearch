@@ -1,0 +1,34 @@
+# Source files (only dist is needed)
+nodes/
+credentials/
+tsconfig.json
+tsconfig.tsbuildinfo
+.tsbuildinfo
+
+# Development files
+.eslintrc.js
+.prettierrc
+.editorconfig
+
+# Git
+.git/
+.gitignore
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Test files
+__tests__/
+*.test.ts
+*.spec.ts
+coverage/
+
+# Other
+*.log
+*.md
+!README.md
+.DS_Store
+Thumbs.db

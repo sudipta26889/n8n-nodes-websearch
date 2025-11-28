@@ -1,0 +1,11 @@
+import type { SearchProvider } from '../config/types';
+import { TavilyProvider } from './tavily';
+import { SerperProvider } from './serper';
+import { ExaProvider } from './exa';
+import { GoogleCseProvider } from './googleCse';
+import { BraveProvider } from './brave';
+import { SerpApiProvider } from './serpapi';
+import { DuckDuckGoProvider } from './duckduckgo';
+export declare function getProvider(name: string): SearchProvider | undefined;
+export declare function getProviderNames(): string[];
+export { TavilyProvider, SerperProvider, ExaProvider, GoogleCseProvider, BraveProvider, SerpApiProvider, DuckDuckGoProvider, };
