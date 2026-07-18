@@ -78,6 +78,16 @@ export class WebSearchApi implements ICredentialType {
 			description: 'API key from serpapi.com (100 free searches/month)',
 		},
 
+		// === SearchApi.io ===
+		{
+			displayName: 'SearchApi API Key',
+			name: 'searchApiKey',
+			type: 'string',
+			typeOptions: { password: true },
+			default: '',
+			description: 'API key from searchapi.io for real-time Google SERP data',
+		},
+
 		// === DuckDuckGo ===
 		{
 			displayName: 'Enable DuckDuckGo',

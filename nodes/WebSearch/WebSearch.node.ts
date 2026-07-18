@@ -18,7 +18,7 @@ export class WebSearch implements INodeType {
 		group: ['transform'],
 		version: 1,
 		subtitle: '={{$parameter["mode"] === "specific" ? $parameter["provider"] : "Auto Fallback"}}',
-		description: 'Smart web search with multiple provider fallback (Tavily, Serper, Exa, Google CSE, Brave, SerpApi, DuckDuckGo)',
+		description: 'Smart web search with multiple provider fallback (Tavily, Serper, Exa, Google CSE, Brave, SerpApi, SearchApi.io, DuckDuckGo)',
 		defaults: {
 			name: 'Web Search',
 		},
@@ -91,7 +91,7 @@ export class WebSearch implements INodeType {
 						mode: ['auto'],
 					},
 				},
-				description: 'Comma-separated provider names in priority order. Leave empty for default: tavily,serper,exa,googleCse,brave,serpapi,duckduckgo',
+				description: 'Comma-separated provider names in priority order. Leave empty for default: tavily,serper,exa,googleCse,brave,serpapi,searchapi,duckduckgo',
 			},
 
 			// Search options

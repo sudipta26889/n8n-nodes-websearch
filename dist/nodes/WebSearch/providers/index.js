@@ -1,6 +1,6 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.DuckDuckGoProvider = exports.SerpApiProvider = exports.BraveProvider = exports.GoogleCseProvider = exports.ExaProvider = exports.SerperProvider = exports.TavilyProvider = void 0;
+exports.DuckDuckGoProvider = exports.SearchApiProvider = exports.SerpApiProvider = exports.BraveProvider = exports.GoogleCseProvider = exports.ExaProvider = exports.SerperProvider = exports.TavilyProvider = void 0;
 exports.getProvider = getProvider;
 exports.getProviderNames = getProviderNames;
 const tavily_1 = require("./tavily");
@@ -15,6 +15,8 @@ const brave_1 = require("./brave");
 Object.defineProperty(exports, "BraveProvider", { enumerable: true, get: function () { return brave_1.BraveProvider; } });
 const serpapi_1 = require("./serpapi");
 Object.defineProperty(exports, "SerpApiProvider", { enumerable: true, get: function () { return serpapi_1.SerpApiProvider; } });
+const searchapi_1 = require("./searchapi");
+Object.defineProperty(exports, "SearchApiProvider", { enumerable: true, get: function () { return searchapi_1.SearchApiProvider; } });
 const duckduckgo_1 = require("./duckduckgo");
 Object.defineProperty(exports, "DuckDuckGoProvider", { enumerable: true, get: function () { return duckduckgo_1.DuckDuckGoProvider; } });
 const providers = {
@@ -24,6 +26,7 @@ const providers = {
     googleCse: new googleCse_1.GoogleCseProvider(),
     brave: new brave_1.BraveProvider(),
     serpapi: new serpapi_1.SerpApiProvider(),
+    searchapi: new searchapi_1.SearchApiProvider(),
     duckduckgo: new duckduckgo_1.DuckDuckGoProvider(),
 };
 function getProvider(name) {

@@ -7,6 +7,7 @@ import { ExaProvider } from './exa';
 import { GoogleCseProvider } from './googleCse';
 import { BraveProvider } from './brave';
 import { SerpApiProvider } from './serpapi';
+import { SearchApiProvider } from './searchapi';
 import { DuckDuckGoProvider } from './duckduckgo';
 
 /**
@@ -20,6 +21,7 @@ const providers: Record<ProviderName, SearchProvider> = {
 	googleCse: new GoogleCseProvider(),
 	brave: new BraveProvider(),
 	serpapi: new SerpApiProvider(),
+	searchapi: new SearchApiProvider(),
 	duckduckgo: new DuckDuckGoProvider(),
 };
 
@@ -47,5 +49,6 @@ export {
 	GoogleCseProvider,
 	BraveProvider,
 	SerpApiProvider,
+	SearchApiProvider,
 	DuckDuckGoProvider,
 };

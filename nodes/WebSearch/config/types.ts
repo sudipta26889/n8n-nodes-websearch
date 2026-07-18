@@ -91,5 +91,6 @@ export interface WebSearchCredentials {
 	googleCseId?: string;
 	braveApiKey?: string;
 	serpApiKey?: string;
+	searchApiKey?: string;
 	enableDuckDuckGo?: boolean;
 }
