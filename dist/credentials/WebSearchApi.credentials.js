@@ -63,6 +63,14 @@ class WebSearchApi {
                 description: 'API key from serpapi.com (100 free searches/month)',
             },
             {
+                displayName: 'SearchApi API Key',
+                name: 'searchApiKey',
+                type: 'string',
+                typeOptions: { password: true },
+                default: '',
+                description: 'API key from searchapi.io for real-time Google SERP data',
+            },
+            {
                 displayName: 'Enable DuckDuckGo',
                 name: 'enableDuckDuckGo',
                 type: 'boolean',

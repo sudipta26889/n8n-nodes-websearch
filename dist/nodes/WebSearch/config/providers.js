@@ -10,6 +10,7 @@ exports.DEFAULT_PROVIDER_SEQUENCE = [
     'googleCse',
     'brave',
     'serpapi',
+    'searchapi',
     'duckduckgo',
 ];
 exports.PROVIDER_CONFIG = {
@@ -48,6 +49,12 @@ exports.PROVIDER_CONFIG = {
         requiresKey: true,
         keyField: 'serpApiKey',
         description: 'Multi-engine SERP data (100 free/month)',
+    },
+    searchapi: {
+        name: 'SearchApi.io',
+        requiresKey: true,
+        keyField: 'searchApiKey',
+        description: 'Real-time Google SERP data with structured results',
     },
     duckduckgo: {
         name: 'DuckDuckGo',

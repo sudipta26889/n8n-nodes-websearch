@@ -5,7 +5,7 @@ Smart web search node for n8n with **multiple provider fallback**. Automatically
 ## Features
 
 - **Smart Fallback**: Automatically tries providers in sequence until good results are found
-- **7 Search Providers**: Tavily, Serper.dev, Exa, Google CSE, Brave Search, SerpApi, DuckDuckGo
+- **8 Search Providers**: Tavily, Serper.dev, Exa, Google CSE, Brave Search, SerpApi, SearchApi.io, DuckDuckGo
 - **Dual Validation**: Checks both result count AND quality before accepting results
 - **Three Modes**: Auto (smart fallback), Specific provider, or Custom priority order
 - **Tool Ready**: Can be used as a tool in AI agent workflows (`usableAsTool: true`)
@@ -34,7 +34,8 @@ npm install n8n-nodes-websearch
 | 4 | Google CSE | 100/day | Reliable, traditional |
 | 5 | Brave Search | Free tier | Privacy-first |
 | 6 | SerpApi | 100/month | Multi-engine fallback |
-| 7 | DuckDuckGo | Unlimited | No API key needed |
+| 7 | SearchApi.io | API key required | Real-time Google SERP data |
+| 8 | DuckDuckGo | Unlimited | No API key needed |
 
 ## Credentials Setup
 
@@ -48,6 +49,7 @@ Add your API keys in n8n credentials. You only need to configure the providers y
 | Google CSE | API Key + Search Engine ID | [Google Cloud Console](https://console.cloud.google.com) |
 | Brave Search | API Key | [brave.com/search/api](https://brave.com/search/api) |
 | SerpApi | API Key | [serpapi.com](https://serpapi.com) |
+| SearchApi.io | API Key | [searchapi.io](https://www.searchapi.io) |
 | DuckDuckGo | Enable toggle | No API key needed! |
 
 ## Usage

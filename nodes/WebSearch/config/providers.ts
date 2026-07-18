@@ -19,6 +19,7 @@ export const DEFAULT_PROVIDER_SEQUENCE = [
 	'googleCse',   // 100/day free, reliable
 	'brave',       // Privacy-first, free tier
 	'serpapi',     // Multi-engine, 100/month
+	'searchapi',   // Real-time Google SERP data
 	'duckduckgo',  // Unlimited free, no API key needed
 ] as const;
 
@@ -64,6 +65,12 @@ export const PROVIDER_CONFIG: ProviderRegistry = {
 		requiresKey: true,
 		keyField: 'serpApiKey',
 		description: 'Multi-engine SERP data (100 free/month)',
+	},
+	searchapi: {
+		name: 'SearchApi.io',
+		requiresKey: true,
+		keyField: 'searchApiKey',
+		description: 'Real-time Google SERP data with structured results',
 	},
 	duckduckgo: {
 		name: 'DuckDuckGo',

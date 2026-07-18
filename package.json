@@ -1,7 +1,7 @@
 {
 	"name": "n8n-nodes-websearch",
 	"version": "1.0.0",
-	"description": "Smart web search node for n8n with multiple provider fallback (Tavily, Serper, Exa, Google CSE, Brave, SerpApi, DuckDuckGo)",
+	"description": "Smart web search node for n8n with multiple provider fallback (Tavily, Serper, Exa, Google CSE, Brave, SerpApi, SearchApi.io, DuckDuckGo)",
 	"license": "MIT",
 	"homepage": "https://github.com/sudipta26889/n8n-nodes-websearch",
 	"keywords": [
@@ -13,6 +13,7 @@
 		"brave-search",
 		"google-cse",
 		"serpapi",
+		"searchapi",
 		"duckduckgo"
 	],
 	"author": {
